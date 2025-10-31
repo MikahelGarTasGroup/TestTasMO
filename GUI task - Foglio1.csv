@@ -1,0 +1,48 @@
+Data Rich.,Task,Note,Stato Fix,Owner
+Frontend,,,,
+9/10/25,aggiungere id x super admin nella tab transazioni nel dettaglio del bulk,,DONE,Feltrin
+9/10/25,aggiungere la logica del reload automatico e bottone x refresh anche x i file,,DONE,Feltrin
+9/10/25,sistemare css x country e ambiente,,DONE,Feltrin
+9/10/25,aggiungere il cambio lingua nelle preferenze (local storage) così da dare la precedenza alla preferenza pittosto che alla lingua del browser,,DONE,Feltrin
+9/10/25,mappatura ed estrazione nome e cognome dal token + aggiungere proprietà dell'utente dinamiche (da mettere in config) da visualizzare nel popup del profilo,,DONE,Feltrin
+9/10/25,"comportamento ricerca ""strano"" del tipo che resta la ricerca precedente",,DONE,Feltrin
+9/10/25,aggiunta delle note quando viene fatta azione manuale dall'utente (post sviluppo activities BE),attendere sviluppo activities BE,,
+13/10/25,"vorrebbero che il filtro sull'RM Unit ID funzionasse anche senza gli zeri non significativi. Per cui se uno è ""00253"" vorrebbero poter trovarlo inserendo anche ""253"" nel filtro",,DONE,Feltrin
+13/10/25,"nel dettaglio FILE aggiungere una tab ""Transazioni"" contenente l'elenco delle transazioni contenute nel file quando non vengono creati i bulk (es. ST0, T20, etc)",,DONE,Feltrin
+13/10/25,revisione sezione filtri nascosti (fare sviluppo per avere la possibilità di dividere in sezioni e gruppi),,DONE,Feltrin
+14/10/25,modifica a pdf signPad - ALM 838 pj002433,vedi ALM_AT_838.pdf,DONE,Feltrin
+14/10/25,"Messaggi Vop - ALM 841 pj002433
+Enclosed please see the re-phraded Pop-up messages of VoP check for manual data entry in OM. The text is a legal requirement. ",vedi ALM_AT_841.doc,DONE,Feltrin
+14/10/25,"Errore su iban creditore in Manual Entry - ALM 840 pj002433
+if you insert an invalid IBAN of the beneficiary - in the step 'beneficiary information' - 
+i.e. the IBAN is too short or the numbers are not correct, following error message occurs.
+The correct error message should be: IBAN of the beneficiary is invalid (German: der IBAN des Empfängers wurde falsch eingegeben)",vedi ALM_AT_840.png,,
+15/10/25,"Eliminare i seguenti campi presenti nel modulo ""Advanced"" nel dettaglio della transazione:
+source
+reservation id",,DONE,Feltrin
+15/10/25,"Modifica al filtro RM Unit ID - ALM 844 pj002433
+Field 'RM Unit ID' search in OM GUI does not accept the leading 0’s. For example, the unit 00385 must be search only with 385. This must be corrected to support all options e.g.00385, 0385, 385.",,DA TESTARE,Feltrin
+16/10/25,"Modifica al PDF che generiamo sui Payments - ALM 350 CEE
+1. Per tutte le country, aggiungere ""Currency"" (sotto al campo Amount) nella sezione Transaction Info 
+2. SOLO per le CEE, aggiungere ""Creditor Prefix account"", ""Creditor Account"", ""Creditor Bank code""  (dopo il campo IBAN) nella sezione Creditor Info",,DONE,Feltrin
+16/10/25,"Comportamento filtri in Inquiry Transaction - ALM 356 CEE
+1. da sistemare il comportamente sulla CREATE_AT. Di default sono ordinate per CREATED_AT decrescente. Quando si preme ""Reset Filter"" l'ordinamento cambia in crescente
+2. quando filtro sulla CREATED_AT ci perdiamo le prime due ore (dalle 00:00 alle 01:59)",,DONE,Feltrin
+21/10/25,"In Manual Data Entry aggiungere un controllo sulla lunghezza del Nome del Creditore. 
+Bisogna impedire all'utente di inserire un Nome Creditore maggiore di 70 char",,DONE,Feltrin
+24/10/25,"Implementazione correlazione tra file duplicati - ALM 328 pj636478
+In caso di file duplicati bisogna aggiungere nella tab ""Files"" la correlazione con il file originale dal quale è scaturita la duplicazione",,DA TESTARE,Feltrin
+27/10/25,"mail del 27/10 di Venga Davide (ITA)
+I bonifici non autorizzati e cancellati automaticamente dopo il batch delle 24h riportano nella history la data dell’inseriment",vedi 27-10_data_history.png,,
+27/10/25,"mail del 27/10 di Venga Davide (ITA)
+Ho provato a far accedere su OM un collega di filiale in produzione e quando clicca su alcuni menù come Inquiry Transazioni o Autorizzazione 1° livello, riceve il seguente errore
+Matricola 36620 – profilo OM su filiale 30654 à OV0070",vedi 27-10_errore_inquiry.png,,
+29/10/25,"inquiry FILE - inserisco un filtro (per esempio OM reference), entro nel dettaglio dell'entità, quando faccio ""back"" e torno sull'inquiry rimane giustamente selezionato il filtro impostato ma la lista è vuota (non viene visualizzato il record e devo cliccare nuovamente search per rifiltrare). Controllare anche tutti gli altri menu",,DA TESTARE,Feltrin
+30/10/25,"mail del 30/10 di Venga Davide (ITA)
+Aggiungo una cosa al volo che ti avevo segnalato: I campi sono alimentati male…….la filiale è 200
+[MATTEO] Nell'inquiry del Manual Entry dobbiamo sostituire la colonna attuale ""Debtor BRN"" con la colonna ""Debtor Account Branch"" come abbiamo già in tutti gli altri menu di inquiry",vedi 30-10_debtor_branch.png,DA TESTARE,Feltrin
+Backend,,,,
+9/10/25,packageID x le CEE salvare nuovo campo nella payment,,DONE,Bianucci
+9/10/25,source channel e sia code da aggiungere nell'inquiry dei bulk,,,
+9/10/25,"correlazione file OV0, CAMT54, P2 con Input Bulk",,,
+9/10/25,sviluppo activities,,,
